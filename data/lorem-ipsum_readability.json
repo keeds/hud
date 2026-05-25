@@ -1,0 +1,9 @@
+{
+  "path": "data/lorem-ipsum.txt",
+  "total_characters": 2194,
+  "readability_scores": {
+    "flesch_reading_ease": 24.23,
+    "flesch_kincaid_grade": 11.87
+  },
+  "sentence_count": 40
+}
